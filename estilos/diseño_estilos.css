@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(182, 182, 187);
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(red, rgb(99, 150, 99), rgb(155, 35, 35));
+}
+h1{
+    color:brown;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
+p{
+    font-style: normal;
+    font-size: 18px;
+}
