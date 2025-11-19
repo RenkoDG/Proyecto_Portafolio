@@ -12,3 +12,8 @@ p{
     font-style: normal;
     font-size: 18px;
 }
+ul{
+    background-color: aquamarine;
+    border-style: dotted;
+    border-radius: 10px;
+}
